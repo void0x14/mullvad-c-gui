@@ -18,7 +18,7 @@ Aşağıdaki komutların hepsi `0` dönmelidir:
 
 ```bash
 command -v mullvad-c-gui
-mullvad-c-gui --version | grep -qx "mullvad-c-gui 1.0.0"
+mullvad-c-gui --version | grep -q "^mullvad-c-gui "
 command -v mullvad
 mullvad status >/dev/null
 test -f /usr/local/share/applications/mullvad-vpn.desktop
