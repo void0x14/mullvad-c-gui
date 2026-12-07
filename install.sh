@@ -55,6 +55,7 @@ ICON="$PREFIX/share/icons/hicolor/scalable/apps/mullvad-c-gui.svg"
 if [ "$(id -u)" -eq 0 ]; then
   SUDO=()
 else
+  command -v sudo >/dev/null 2>&1 || die "Root degilsin ve sudo yok. Betigi root olarak calistir."
   SUDO=(sudo)
 fi
 
