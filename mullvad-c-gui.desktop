@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Mullvad VPN
+GenericName=VPN Client
+Comment=Resmi Mullvad daemon için hafif GTK3 arayüzü
+Exec=mullvad-c-gui
+Icon=mullvad-c-gui
+Terminal=false
+Categories=Network;Security;
+Keywords=mullvad;vpn;wireguard;gtk;
+StartupNotify=true
+StartupWMClass=mullvad-c-gui

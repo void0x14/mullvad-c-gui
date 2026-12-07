@@ -1,0 +1,4 @@
+mullvad-c-gui
+*.o
+*.core
+*.tar.gz
