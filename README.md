@@ -59,6 +59,14 @@ cd mullvad-c-gui
 
 Kurulum sistem dizinlerine yazar; `sudo` gerekir. Betik root olarak da çalışabilir. `PREFIX` ortam değişkeni de kullanılabilir.
 
+Root yoksa veya `/usr/local` yazılamıyorsa kullanıcı dizinine kur:
+
+```bash
+./install.sh --prefix "$HOME/.local"
+```
+
+Bu durumda masaüstü girdisi mutlak yolu gösterir; `mullvad-c-gui` komutu için `~/.local/bin` PATH'te olmalıdır.
+
 ## Kullanım
 
 Menüden **Mullvad VPN** veya terminalden:

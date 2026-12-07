@@ -203,7 +203,10 @@ if pgrep -x mullvad-c-gui >/dev/null 2>&1; then
 fi
 
 run_root install -Dm755 "$SRC/mullvad-c-gui" "$BIN"
-run_root install -Dm644 "$SRC/mullvad-c-gui.desktop" "$DESKTOP"
+DESKTOP_TMP="$(mktemp)"
+sed "s|^Exec=.*|Exec=$BIN|" "$SRC/mullvad-c-gui.desktop" > "$DESKTOP_TMP"
+run_root install -Dm644 "$DESKTOP_TMP" "$DESKTOP"
+rm -f "$DESKTOP_TMP"
 run_root install -Dm644 "$SRC/icons/mullvad-c-gui.svg" "$ICON"
 refresh_caches
 
